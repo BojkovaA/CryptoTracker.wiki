@@ -16,6 +16,8 @@ Upon selecting an option from the dropdown, the charts should refresh and displa
 4. On dropdown value change, call fetchChartData() again to refresh the data.
 
 
+***
+
 # Request 2
 ### Objective: 
 Add sorting functionality to the Live Market component.  
