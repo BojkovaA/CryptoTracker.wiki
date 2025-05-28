@@ -10,7 +10,7 @@ The Crypto Dashboard App is a dynamic web application that allows users to:
 
 * Create and manage a personal crypto portfolio, with user authentication handled via Firebase.
 
-The application is built using Vue.js 3 and integrates state management with Pinia. Cryptocurrency data is fetched from the CoinGecko API through a dedicated service layer, and Vue3-carousel is used to highlight trending coins. Navigation between views is handled with Vue Router, providing a smooth and intuitive user experience.
+The application is built using Vue.js 3 and integrates state management with Pinia. Cryptocurrency data is fetched from the CoinCap API through a dedicated service layer, and Vue3-carousel is used to highlight trending coins. Navigation between views is handled with Vue Router, providing a smooth and intuitive user experience.
 
 # Project File Structure
 The CryptoTracker project follows a modular and scalable folder structure, ensuring maintainability and clarity across all layers of the application. Below is a breakdown of the key directories and their responsibilities:
@@ -46,7 +46,7 @@ The CryptoTracker project follows a modular and scalable folder structure, ensur
 │   ├── services/                   # API communication and business logic
 │   │   ├── authService.js          # Authentication logic (login, register, logout)
 │   │   ├── ChartService.js         # Fetches historical pricing data for charts
-│   │   └── CoinService.js          # Retrieves market data and coin info from CoinGecko
+│   │   └── CoinService.js          # Retrieves market data and coin info from CoinCap
 │
 │   ├── store/                      # Global state management using Pinia
 │   │   └── coinStore.js            # Stores and manages selected coins and portfolio data
