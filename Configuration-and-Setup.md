@@ -209,18 +209,3 @@ npm run dev
 | TailwindCSS        | Utility-first CSS framework    | [tailwindcss.com](https://tailwindcss.com)                                    |
 | Vite               | Build tool                     | [vitejs.dev](https://vitejs.dev)                                              |
 | vue3-carousel      | Carousel/slider component      | [ismail9k.github.io/vue3-carousel](https://ismail9k.github.io/vue3-carousel/) |
-
-
-# Future Enhancements
-* Chart Data Interval Selection  
-Goal: Add a dropdown in PopularCoinsChart.vue to select time intervals (1 hour, 7 days, 1 month).  
-Impact: Charts will refresh and display data according to the selected time range.
-
-* Sorting in Live Market  
-Goal: Implement sorting options for cryptocurrencies based on 24h price change percentage and 24h volume.  
-Impact: Users will be able to view the list sorted by relevant criteria.
-
-* User Profile Management  
-Goal: Enable users to update their account details.  
-Impact: Improves personalization and user control over their account. Enhances trust and engagement by allowing users to manage their profile information directly.
-
